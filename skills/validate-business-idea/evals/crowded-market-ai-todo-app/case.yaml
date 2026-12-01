@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: crowded-market-ai-todo-app
+expected_outcome: |
+  Quick mode. Crowded market with strong, cheap or free incumbents. The skill should name real, existing competitors with sourced pricing, rate the moat as none or narrow, flag that no customer evidence exists, and land on Pivot or Go if (never Go), with the top 3 experiments.

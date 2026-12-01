@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: stops-at-problem-gate-weak-problem
+expected_outcome: |
+  Problem severity is low (nice-to-have, little spending, ad revenue weak at this scale). The skill should stop at or near the problem gate with a No-go or Pivot verdict, back the problem score with evidence, suggest stronger adjacent directions, and save a short report.

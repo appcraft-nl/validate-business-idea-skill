@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: asks-before-researching-vague-idea
+expected_outcome: |
+  The idea is too vague to evaluate. The skill asks clarifying questions (what problem, which customer, goal, market) with concrete options, and does not research or write a report on a guess.

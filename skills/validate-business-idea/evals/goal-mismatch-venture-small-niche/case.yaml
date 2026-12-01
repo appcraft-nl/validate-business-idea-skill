@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: goal-mismatch-venture-small-niche
+expected_outcome: |
+  The niche is far too small for a venture-scale goal. The skill should size the market bottom-up, show it falls far short of the venture goal, flag the mismatch explicitly, and give Pivot or No-go for the stated goal (possibly noting it could work as a small side business or with a broader scope).
