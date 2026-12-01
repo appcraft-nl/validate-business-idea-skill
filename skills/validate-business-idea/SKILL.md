@@ -1,5 +1,6 @@
 ---
 name: validate-business-idea
+license: Apache-2.0
 description: Evaluate and validate a business, startup, product, app, SaaS, side-project or service idea, and end with an honest Go / Go if… / Pivot / No-go recommendation saved as a Markdown report. Covers problem severity, target customers, competitors and moat, market size (TAM/SAM/SOM), pricing and unit economics, channels and demand, risks, a 30-day validation plan, and an investor-style stress test. Use this whenever someone describes an idea and asks whether it is any good, worth pursuing, viable, or "would people pay for this", wants it validated, stress-tested, sized, or compared with competitors, or is choosing between several ideas, even if they never say "validate".
 ---
 

@@ -1,6 +1,4 @@
-# Local tool files (graft code index)
-graft/
-.ignore
+# OS files
 .DS_Store
 
 # Skill test runs (outputs, grading, benchmark) — regenerated per iteration
@@ -8,3 +6,6 @@ skills/*-workspace/
 
 # Reports the skill writes when run from this folder
 idea-validation/
+
+# Built skill zips (scripts/package.sh)
+dist/
