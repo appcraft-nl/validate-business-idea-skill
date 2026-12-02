@@ -228,3 +228,14 @@ The grader's notes on the tests:
 - `asks-before-researching-vague-idea` and `goal-mismatch-venture-small-niche` don't separate the configurations, because both pass 100%.
 - The problem-gate case doesn't check that later sections were skipped.
 - The Dutch case doesn't check that the direct competitor (Snelterecht) is named.
+
+## 5. Open items for the next round
+
+- **The Go rule is nearly impossible to meet.** `references/rubric.md` gives "Go" only when the riskiest assumption already has supporting evidence. But `references/modules.md` (Module 7) defines the riskiest assumption as the one with the *least* evidence. In practice even ideas with paying customers land on "Go if…": HACCP bakeries scored 3.8/5 and the Exact Online add-on 3.6/5 (both in `examples/`). Rework the rule, for example "Go when the score is ≥ 4.0, confidence isn't low, and no assumption that could kill the idea is untested", and add a test case that should reach Go. Change the rule on its merits and test it on all cases, not just to produce a Go example. Full write-up: `docs/issues/go-verdict-unreachable.md`.
+- **Quick mode:** say explicitly that a quick gut check doesn't stop for mid-analysis questions, and records its assumptions instead.
+- **Self-check before saving:** have the skill re-check its own sums and confidence ratings. Iteration 1 had an arithmetic slip, and one report gave every dimension "medium" confidence.
+- **Competitor search:** search in the local language and in English. Iteration 1's Dutch run missed a competitor (Callitor) that the baseline found.
+- **Stricter tests:**
+  - check that the problem-gate run really skips the later sections;
+  - check that the Dutch case names its direct competitor (Snelterecht);
+  - make the vague-idea and harp cases discriminate, since both passed 100% with and without the skill.

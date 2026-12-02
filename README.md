@@ -32,6 +32,45 @@ The report is saved to `./idea-validation/<idea>-<date>.md`, in the language you
 
 **Modes:** full (default) · quick ("quick gut check") · a single step ("just do a competitor analysis") · comparing several ideas · updating a report with experiment results.
 
+## Example
+
+Five real reports from the skill (the ideas and founders are made up), from weakest to strongest:
+
+| Verdict | Idea | Mode | What it shows |
+|---|---|---|---|
+| **No-go** | [Bench review map for Dutch cities](examples/bench-review-map-nl.md) | stopped at the problem check | The skill stops early when the problem is weak, and suggests stronger adjacent ideas |
+| **No-go** for the stated goal | [Harp teacher marketplace in Belgium](examples/harp-teacher-marketplace-belgium.md) | full | Bottom-up market sizing against a unicorn goal, and how the verdict changes with a smaller goal |
+| **Pivot** | [AI to-do app for freelancers](examples/ai-todo-app-freelancers-quick.md) | quick gut check | Real competitors with prices, a moat rating of "none", three experiments with pass/fail thresholds |
+| **Go if…** (3.6 / 5) | [Exact Online bank-matching add-on](examples/exact-bank-matching.md) | full | A product with paying customers, threatened by the platform's own free AI feature; the condition is a head-to-head test |
+| **Go if…** (3.8 / 5) | [Done-for-you HACCP logbooks for bakeries](examples/haccp-bakeries.md) | full | Strong demand (38 paying, 41 waiting); the condition is proving that software cuts the founder's time per customer |
+
+None of the examples reaches a full **Go**. The skill only says Go when an idea scores 4.0 or higher *and* its riskiest assumption is already backed by evidence, so even ideas with paying customers usually get "Go if…", with a named test to pass first.
+
+The prompt behind the harp report:
+
+> Validate my startup: a marketplace that connects harp teachers with students in Belgium. Teachers list availability, students book and pay, we take 15%. I want to raise a €2M seed round and build a unicorn. I play the harp and know about 30 teachers personally. No platform built yet.
+
+The top of that report:
+
+> **Verdict: No-go (for the stated goal)**
+>
+> As a venture-backed company, a harp-only lesson marketplace in Belgium can't get anywhere near the size a €2M seed round needs, let alone a unicorn. […] A 15% commission on the private part of that market comes to about €26k of revenue a year in the base case (estimate). A €1B valuation would need around €100M of revenue, which is about 4,000× more. […] Your network of 30 teachers is a real asset. It fits a small, bootstrapped harp project much better than a venture raise.
+
+| Dimension | Score | Confidence |
+|---|---|---|
+| Problem severity (20%) | 2/5 | low |
+| Market size vs goal (10%) | 1/5 | high |
+| Competition, differentiation & moat (15%) | 2/5 | med |
+| Willingness to pay & unit economics (15%) | 2/5 | med |
+| Reachability / distribution (15%) | 3/5 | med |
+| Founder fit (15%) | 3/5 | low |
+| Risk profile (10%) | 2/5 | med |
+| **Weighted total** | **2.2 / 5** | overall: low |
+
+The full report also shows how the verdict changes with a different goal: still No-go as a lifestyle business, and "Go if…" as a cheap side project, provided at least 8 of the founder's 30 teachers list open slots and at least 15 new students book a paid trial within 30 days.
+
+Reports follow the user's language: a Dutch prompt gets a Dutch report. Prices and figures in the examples are a December 2026 snapshot.
+
 ## Install
 
 The skill follows the open [Agent Skills](https://agentskills.io) format (a folder with a `SKILL.md`), so it works in Claude Code, Codex, the Claude app and ChatGPT. Pick your app:
@@ -125,12 +164,14 @@ skills/validate-business-idea/
 PLAN.md                          # the design plan
 TERMS.md                         # glossary of acronyms and jargon
 EVALS.md                         # how to run and grade the tests
+examples/                        # five example reports, No-go to Go if…
+docs/issues/                     # known problems, e.g. why no example reaches Go
 scripts/package.sh               # builds the upload zips for Claude and ChatGPT
 ```
 
 ## Testing
 
-`EVALS.md` describes how to run the test cases with and without the skill, grade them, and review the results in a browser viewer. In the first round the skill passed 23 of 23 checks against 15 of 23 without it. It also produced better-sourced reports and more concrete experiment plans, and took about 1.75× as long.
+`EVALS.md` describes how to run the test cases with and without the skill, grade them, and review the results in a browser viewer. In the first round (5 test ideas, one run each), the skill and plain Claude reached **the same verdict on every idea**. The skill's gains were in how it got there: numbers cited or labelled as estimates, real figures where the baseline guessed, calibrated scores, and 30-day plans with numeric pass/fail thresholds. It took about 1.75× as long. The checks it passed (23 of 23, against 15 of 23 without it) were written alongside the skill, and many test whether a report follows the skill's own format, so they don't show that it judges ideas better.
 
 ## License
 
