@@ -85,6 +85,13 @@ All four work best with **web search** turned on. Without it, the report says so
 
 ### Claude Code, Codex and other coding agents
 
+**As a Claude Code plugin** (this repo is also a plugin marketplace):
+
+```
+/plugin marketplace add appcraft-nl/validate-business-idea-skill
+/plugin install validate-business-idea@appcraft
+```
+
 Use the [skills CLI](https://github.com/vercel-labs/skills). Run without flags, it asks which agents to install for and whether to install for this project only or for your user account:
 
 ```bash

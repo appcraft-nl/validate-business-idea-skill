@@ -1,0 +1,16 @@
+{
+  "name": "appcraft",
+  "description": "Skills by AppCraft for Claude Code.",
+  "owner": {
+    "name": "AppCraft"
+  },
+  "plugins": [
+    {
+      "name": "validate-business-idea",
+      "source": "./",
+      "description": "Evaluate a business, startup or product idea and end with an honest Go / Go if… / Pivot / No-go report saved as Markdown.",
+      "license": "Apache-2.0",
+      "skills": ["./skills/validate-business-idea"]
+    }
+  ]
+}
